@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "MyFont";
+  src: url("./assets/fonts/against%20regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MyFont";
+  src: url("./assets/fonts/against%20regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
